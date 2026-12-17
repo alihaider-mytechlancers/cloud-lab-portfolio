@@ -1,0 +1,17 @@
+Full archive counts {'Arborio': 15000, 'Basmati': 15000, 'Ipsala': 15000, 'Jasmine': 15000, 'Karacadag': 15000}
+Training / validation / test 3500 750 750
+Validation accuracy by C [(1, 0.9586666666666667), (10, 0.9693333333333334)]
+Selected C 10               precision    recall  f1-score   support
+
+     Arborio      0.960     0.960     0.960       150
+     Basmati      0.959     0.940     0.949       150
+      Ipsala      0.961     0.987     0.974       150
+     Jasmine      0.966     0.953     0.960       150
+   Karacadag      0.960     0.967     0.963       150
+
+    accuracy                          0.961       750
+   macro avg      0.961     0.961     0.961       750
+weighted avg      0.961     0.961     0.961       750
+
+example-1.png Arborio
+example-2.png Basmati

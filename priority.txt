@@ -1,0 +1,30 @@
+Initialising...
+Starting CloudSim version 3.0
+Lab is starting...
+Ali is starting...
+Entities started.
+0.0: Ali: Cloud Resource List received with 1 resource(s)
+0.0: Ali: Trying to Create VM #0 in Lab
+0.1: Ali: VM #0 has been created in Datacenter #2, Host #0
+0.1: Ali: Sending cloudlet 3 to VM #0
+0.1: Ali: Sending cloudlet 2 to VM #0
+0.1: Ali: Sending cloudlet 1 to VM #0
+0.1: Ali: Sending cloudlet 0 to VM #0
+3.1: Ali: Cloudlet 3 received
+7.1: Ali: Cloudlet 2 received
+9.1: Ali: Cloudlet 1 received
+15.1: Ali: Cloudlet 0 received
+15.1: Ali: All Cloudlets executed. Finishing...
+15.1: Ali: Destroying VM #0
+Ali is shutting down...
+Simulation: No more future events
+CloudInformationService: Notify all CloudSim entities for shutting down.
+Lab is shutting down...
+Ali is shutting down...
+Simulation completed.
+Simulation completed.
+id priority start finish status
+3 2 0.10 3.10 Success
+2 2 3.10 7.10 Success
+1 1 7.10 9.10 Success
+0 1 9.10 15.10 Success
